@@ -1,0 +1,2663 @@
+{
+  "maincategory": [
+    {
+      "name": "Electronics",
+      "pic": "maincategory/electronics.jpg",
+      "status": false,
+      "id": "d46d"
+    },
+    {
+      "name": "Furnitures",
+      "pic": "maincategory/banner11.jpg",
+      "status": false,
+      "id": "6f55"
+    },
+    {
+      "name": "Female",
+      "pic": "maincategory/banner5.jpg",
+      "status": true,
+      "id": "66f0"
+    },
+    {
+      "name": "Male",
+      "pic": "maincategory/banner1.jpg",
+      "status": true,
+      "id": "ac52"
+    },
+    {
+      "id": "185d",
+      "name": "Kids",
+      "pic": "maincategory/kids.jpg",
+      "status": true
+    },
+    {
+      "name": "Sports",
+      "pic": "maincategory/Sports.jpg",
+      "status": false,
+      "id": "7848"
+    }
+  ],
+  "subcategory": [
+    {
+      "name": "Jeans & Trouser",
+      "pic": "subcategory/jeans.jpg",
+      "status": true,
+      "id": "e0b9"
+    },
+    {
+      "id": "bc99",
+      "name": "Shirt",
+      "pic": "subcategory/shirt.jpg",
+      "status": true
+    },
+    {
+      "id": "a3c6",
+      "name": "T-Shirt",
+      "pic": "subcategory/tshirt.jpg",
+      "status": true
+    },
+    {
+      "name": "Sneaker",
+      "pic": "subcategory/Sneaker.jpg",
+      "status": true,
+      "id": "3e98"
+    },
+    {
+      "id": "b777",
+      "name": "Headphone",
+      "pic": "subcategory/Headphone.jpg",
+      "status": true
+    },
+    {
+      "id": "b656",
+      "name": "Chain & Ring",
+      "pic": "subcategory/Chain-ring.jpg",
+      "status": true
+    },
+    {
+      "id": "620e",
+      "name": "Smart Watch",
+      "pic": "subcategory/SmartWatch.jpg",
+      "status": true
+    },
+    {
+      "name": "Furnitures",
+      "pic": "subcategory/Furniture.jpg",
+      "status": true,
+      "id": "2e02"
+    },
+    {
+      "id": "855c",
+      "name": "Sofa",
+      "pic": "subcategory/Sofa.jpg",
+      "status": true
+    },
+    {
+      "id": "1492",
+      "name": "Wallet",
+      "pic": "subcategory/Wallet.jpg",
+      "status": true
+    },
+    {
+      "id": "b524",
+      "name": "Sandel- Purse",
+      "pic": "subcategory/Sandel-purse.jpg",
+      "status": true
+    },
+    {
+      "id": "b6bb",
+      "name": "GYM",
+      "pic": "subcategory/GYM (1).jpg",
+      "status": true
+    }
+  ],
+  "brand": [
+    {
+      "id": "5aac",
+      "name": "Adidas",
+      "pic": "Brand/adidas.png",
+      "status": true
+    },
+    {
+      "id": "0645",
+      "name": "Puma",
+      "pic": "Brand/puma.jpg",
+      "status": true
+    },
+    {
+      "id": "162f",
+      "name": "Gucci",
+      "pic": "Brand/gucci.png",
+      "status": true
+    },
+    {
+      "id": "9c32",
+      "name": "Nike",
+      "pic": "Brand/nike.png",
+      "status": true
+    },
+    {
+      "id": "7d6c",
+      "name": "Zara",
+      "pic": "Brand/zara.png",
+      "status": true
+    },
+    {
+      "id": "6ce4",
+      "name": "Mufti",
+      "pic": "Brand/mufti.png",
+      "status": true
+    },
+    {
+      "id": "f418",
+      "name": "U.S Polo Assn",
+      "pic": "Brand/U.S.-Polo-Assn-Logo.jpg",
+      "status": true
+    },
+    {
+      "id": "62bc",
+      "name": "Tommy Hilfiger",
+      "pic": "Brand/tommy-hilfiger.png",
+      "status": true
+    },
+    {
+      "id": "00ba",
+      "name": "COBB",
+      "pic": "brand/images (1).png",
+      "status": true
+    }
+  ],
+  "product": [
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans",
+      "brand": "Nike",
+      "color": [
+        "Black",
+        "White",
+        "Gray",
+        "Blue",
+        "Brown"
+      ],
+      "size": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "basePrice": 2400,
+      "discount": 40,
+      "finalPrice": 1440,
+      "stock": true,
+      "stockQuantity": 24,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "d6af",
+      "description": "<p>\n\nElevate your casual wardrobe with these <strong data-start=\"398\" data-end=\"426\">Adidas regular fit jeans</strong> — a perfect blend of classic denim style and legendary Adidas quality. Crafted from premium cotton denim, these jeans deliver a timeless silhouette that is <strong data-start=\"583\" data-end=\"622\">comfortable, durable, and versatile</strong> for everyday wear. The <strong data-start=\"646\" data-end=\"661\">regular fit</strong> offers a balanced shape that’s not too loose and not too tight, making them ideal for all body types and occasions — whether you’re heading out with friends, running errands, or just relaxing. \n<br /></p>"
+    },
+    {
+      "name": "Female Regular Jeans",
+      "mainCategory": "Female",
+      "subCategory": "Jeans",
+      "brand": "Zara",
+      "color": [
+        "Black",
+        "White",
+        "Purple",
+        "Pink",
+        "Brown"
+      ],
+      "size": [
+        "24",
+        "26",
+        "28",
+        "32",
+        "30",
+        "34"
+      ],
+      "basePrice": 3600,
+      "discount": 30,
+      "finalPrice": 2520,
+      "stock": true,
+      "stockQuantity": 17,
+      "pic": [
+        "product/p6.jpg",
+        "product/p7.jpg",
+        "product/p8.jpg",
+        "product/p9.jpg",
+        "product/p12.jpg",
+        "product/p17.jpg"
+      ],
+      "status": true,
+      "id": "3b00",
+      "description": ""
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans",
+      "brand": "Nike",
+      "color": [
+        "Black",
+        "Blue"
+      ],
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "basePrice": 4450,
+      "discount": 70,
+      "finalPrice": 1335,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p2.jpg",
+        "product/p44.jpg"
+      ],
+      "status": true,
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "id": "d7df",
+      "description": "<p>\n\n</p>\r\n\n\n\n\r\n<p data-start=\"57\" data-end=\"450\">Upgrade your everyday style with <strong data-start=\"90\" data-end=\"123\">Mufti Men’s Regular Fit Jeans</strong>, designed for comfort, durability, and timeless appeal. Crafted from high-quality denim fabric, these jeans offer a soft feel with long-lasting strength, making them perfect for daily wear. The regular fit provides a comfortable silhouette that is neither too tight nor too loose, allowing ease of movement throughout the day.</p>\r\n\n\n\n\n\n\r\n<p data-start=\"452\" data-end=\"782\">Featuring a classic five-pocket design, sturdy stitching, and a reliable button-zip closure, these Mufti jeans blend practicality with modern style. Whether paired with a casual t-shirt or a smart shirt, they are ideal for office wear, outings, or weekend looks. A must-have wardrobe essential for men who value comfort and style.</p>\r\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Female Jeans Mufti",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "Black",
+        "White",
+        "Blue"
+      ],
+      "size": [
+        "28",
+        "26",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 6788,
+      "discount": 90,
+      "finalPrice": 678,
+      "stock": true,
+      "stockQuantity": 20,
+      "pic": [
+        "product/p6.jpg",
+        "product/p9.jpg",
+        "product/p12.jpg",
+        "product/p17.jpg",
+        "product/p19.jpg"
+      ],
+      "status": true,
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "id": "d441",
+      "description": "<p>\n\nEnhance your everyday wardrobe with&nbsp; Mufti Women’s Regular Fit Jeans, designed to offer the perfect balance of comfort and style. Made from premium-quality denim, these jeans feel soft on the skin while providing durability for long-lasting wear. The regular fit ensures a flattering shape with enough room for all-day comfort.</p>\r\n\n\n\n\n\n\n\n\r\n<p><br /></p>\r\n\n\n\n\n\n\n\n\n\n\r\n<p data-start=\"391\" data-end=\"657\">Featuring a classic button closure, smooth stitching, and functional pockets, these jeans are ideal for both casual outings and daily wear. Easy to style with tops, shirts, or kurtis, Mufti women’s jeans are a versatile essential for a confident and effortless look.</p>\r\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Nike",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "basePrice": 4449,
+      "discount": 70,
+      "finalPrice": 1334,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p7.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "id": "2f7a",
+      "description": "<span style=\"font-weight: bold;\">This is Sample Product for <span style=\"text-decoration-line: underline; font-style: italic;\">Testing Purpose</span></span>"
+    },
+    {
+      "name": "Women’s Slim Fit Denim Jeans",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "basePrice": 2343,
+      "discount": 40,
+      "finalPrice": 1405,
+      "stock": true,
+      "stockQuantity": 49,
+      "pic": [
+        "product/p6.jpg",
+        "product/p9.jpg",
+        "product/p12.jpg"
+      ],
+      "status": true,
+      "id": "b84f",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n</p>\r\n\n\r\n<p data-start=\"179\" data-end=\"649\">Step into effortless style with the <strong data-start=\"234\" data-end=\"266\">Mufti Women’s Slim Fit Jeans</strong>, crafted for the modern woman who values both comfort and confidence. Designed with precision, these jeans offer a sleek silhouette that enhances your natural shape while allowing unrestricted movement. The premium stretchable denim fabric ensures a perfect fit, while the soft texture provides day-long comfort — whether you’re at work, out shopping, or catching up with friends.</p>\r\n\n\n\n\r\n<p data-start=\"651\" data-end=\"1021\">Featuring a mid-rise waist and classic five-pocket styling, these jeans combine Mufti’s signature design with versatile elegance. Pair them with a trendy top, casual tee, or formal shirt — they’re perfect for any occasion. With durable stitching, fade-resistant wash, and timeless appeal, these jeans are a must-have wardrobe essential for every fashion-forward woman.</p>\r\n\n\n\n\r\n<p data-start=\"1023\" data-end=\"1038\"><strong data-start=\"1023\" data-end=\"1036\">Features:</strong></p>\r\n\n\n\n\r\n<ul><li><span style=\"font-weight: bold;\">\nSlim fit design for a modern, flattering look</span></li><li><span style=\"font-style: italic;\">Premium stretchable denim for superior comfort</span></li><li><span style=\"text-decoration-line: underline;\">Mid-rise waist with button and zip closure</span></li><li>Classic five-pocket style with durable stitching</li><li>Available in multiple washes and sizes</li><li>Perfect for both casual and semi-formal occasions</li></ul>\r\n\n\r\n<br />\r\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "basePrice": 4450,
+      "discount": 70,
+      "finalPrice": 1335,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p11.jpg",
+        "product/p41.jpg",
+        "product/p49.jpg",
+        "product/p50.jpg",
+        "product/p54.jpg"
+      ],
+      "status": true,
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "id": "51e4",
+      "description": "This is Sample Product"
+    },
+    {
+      "name": "Female Jeans Slim Fit",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Zara",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 3460,
+      "discount": 90,
+      "finalPrice": 346,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p6.jpg",
+        "product/p9.jpg",
+        "product/p12.jpg"
+      ],
+      "status": true,
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "id": "25d8",
+      "description": "<p>\n\n</p>\r\n\n\n\n\n\n\n\n\r\n<p data-start=\"164\" data-end=\"564\">Step into effortless style with CartStudio’s<span style=\"font-weight: bold; background-color: rgb(255, 255, 255);\"> <span style=\"color: rgb(0, 0, 0);\">premium women’s jean</span><span style=\"text-decoration-line: underline; font-style: italic; color: rgb(0, 0, 0);\">s</span></span> — designed for comfort, confidence, and everyday wear. Crafted from high-quality stretchable denim, these jeans perfectly hug your curves while allowing full flexibility. Whether it’s a casual day out or a night with friends, our versatile fits — from skinny to high-rise — keep you fashion-forward all day long.</p>\r\n\n\n\n\n\n\n\n\r\n<ul><li data-start=\"164\" data-end=\"564\"><span style=\"font-weight: bold;\">Soft, breathable, and stretchable fabric</span></li><li data-start=\"164\" data-end=\"564\"><span style=\"font-weight: bold;\">Available in multiple washes and fits</span></li><li data-start=\"164\" data-end=\"564\"><span style=\"font-weight: bold;\">Durable stitching for long-lasting wear</span></li></ul>\r\n\n\n\n\n\n\n\n\n\n\n\r\n<p data-start=\"715\" data-end=\"751\">Perfect blend of comfort and trend</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p data-start=\"753\" data-end=\"831\"><strong data-start=\"753\" data-end=\"767\">Style Tip:</strong> Pair with a crop top or casual tee for a chic, everyday look.</p>\r\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Kids Jeans Mufti",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "28"
+      ],
+      "basePrice": 5678,
+      "discount": 90,
+      "finalPrice": 567,
+      "stock": true,
+      "stockQuantity": 20,
+      "pic": [
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p64.jpg",
+        "product/p66.jpg"
+      ],
+      "status": true,
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "id": "64fd",
+      "description": "<p>\n\n</p>\r\n\n\r\n<p data-start=\"160\" data-end=\"537\">Let your little ones move with comfort and style in <strong data-start=\"231\" data-end=\"251\">Mufti Kids Jeans</strong> — designed for active days and endless fun. Made from soft, stretchable denim, these jeans offer a perfect blend of durability and flexibility, keeping your child comfortable all day long. Whether it’s school, playtime, or family outings, Mufti ensures a trendy look with a snug fit.</p>\r\n\n\n\n\r\n<p data-start=\"539\" data-end=\"554\"><strong data-start=\"539\" data-end=\"552\"></strong></p>\r\n\n\r\n<ul data-start=\"555\" data-end=\"741\"><li><span style=\"font-weight: bold;\">\nPremium quality soft denim fabric</span></li><li><span style=\"font-weight: bold;\">Stretchable and easy to wear</span></li><li><span style=\"font-weight: bold;\">Stylish washes and modern fit</span></li><li><span style=\"font-weight: bold;\">Durable stitching for long-lasting use</span></li><li><span style=\"font-weight: bold;\">Designed for both comfort and play</span></li>\n</ul>\r\n\n\n\n\r\n<p data-start=\"743\" data-end=\"853\"><strong data-start=\"743\" data-end=\"757\">Style Tip:</strong> Pair with a Mufti graphic tee or casual shirt for a cool, everyday outfit your kid will love.</p>\r\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "basePrice": 4450,
+      "discount": 70,
+      "finalPrice": 1335,
+      "stock": true,
+      "stockQuantity": 48,
+      "pic": [
+        "product/p25.jpg",
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "With a dark indigo wash and minimal fading, these jeans are incRedibly versatile and can be easily paiRed with anything from a basic t-shirt to a formal shirt or jacket. The high-quality stitching and robust construction ensure long-lasting wear, making them a reliable choice for your day-to-day adventures.\n\r\n<p data-start=\"1330\" data-end=\"1485\">Whether you're dressing up or keeping it casual, <strong data-start=\"1379\" data-end=\"1405\">Mufti’s Slim Fit Jeans</strong> are your go-to option for a smart, confident look that never goes out of style.</p>\r\n\n\n\n\n\n\r\n<h3 data-section-id=\"1a6pia8\" data-start=\"1492\" data-end=\"1517\"><strong data-start=\"1496\" data-end=\"1517\">Product Features:</strong></h3>\r\n\n\n\n\r\n<ul data-start=\"1519\" data-end=\"1899\"><li><strong data-start=\"1521\" data-end=\"1531\">Brand:</strong> Mufti</li><li><strong data-start=\"1542\" data-end=\"1555\">Fit Type:</strong> Slim Fit</li><li><strong data-start=\"1569\" data-end=\"1582\">Material:</strong> Stretchable Cotton Denim</li><li><strong data-start=\"1612\" data-end=\"1627\">Waist Rise:</strong> Mid-rise</li><li><strong data-start=\"1641\" data-end=\"1653\">Closure:</strong> Button &amp; Zipper</li><li><strong data-start=\"1674\" data-end=\"1684\">Color:</strong> Dark Indigo with subtle fading</li><li><strong data-start=\"1720\" data-end=\"1732\">Pockets:</strong> Classic 5-pocket design</li><li><strong data-start=\"1761\" data-end=\"1771\">Style:</strong> Casual / Semi-Formal</li><li><strong data-start=\"1797\" data-end=\"1809\">Comfort:</strong> Stretch fabric for ease of movement</li><li><strong data-start=\"1850\" data-end=\"1864\">Wash Care:</strong> Machine wash cold, do not bleach</li></ul>",
+      "id": "09c7"
+    },
+    {
+      "name": "Female Jeans Mufti",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9000,
+      "discount": 90,
+      "finalPrice": 900,
+      "stock": true,
+      "stockQuantity": 20,
+      "pic": [
+        "product/p6.jpg",
+        "product/p9.jpg",
+        "product/p12.jpg",
+        "product/p17.jpg",
+        "product/p19.jpg"
+      ],
+      "status": true,
+      "id": "b694",
+      "maincategory": "Electronics",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ligula eros, congue et dui vel, varius ultrices dui. Cras vitae elit dui. Class aptent taciti sociosqu ad litora torquent per conubia nostra,&nbsp;</span></p>\r\n\n\r\n<p><br /></p>\r\n<ul><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">per inceptos himenaeos.<span style=\"text-decoration-line: underline; font-style: italic;\"> Donec tincidunt mi sem, eget condimentum</span> purus aliquet quis.</span></li><li><span style=\"font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255); font-weight: bold;\">Aliquam iaculis lectus sit amet diam tristique, rutrum laoreet lectus pulvinar.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Sed varius sapien id sagittis placerat. Duis facilisis libero eget mi volutpat porttitor.&nbsp;</span></li><li><span style=\"font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 0);\">Praesent porttitor eu lectus vel laoreet. Integer in suscipit mi.&nbsp;</span></li></ul>\r\nVivamus id elementum dolor, a convallis velit. Vivamus gravida gravida nisl non eleifend. Mauris sed turpis vel augue cursus ornare in vel augue. Maecenas iaculis nec ex sed dapibus. Vestibulum eget interdum elit. Nulla rutrum purus a nisi blandit, ut ornare ipsum lacinia."
+    },
+    {
+      "name": "Male Jeans Mufti",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 7800,
+      "discount": 90,
+      "finalPrice": 780,
+      "stock": true,
+      "stockQuantity": 49,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p25.jpg",
+        "product/p26.jpg"
+      ],
+      "status": true,
+      "id": "c538",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p style=\" color: rgb(65, 65, 65); font-size: 14px; line-height: 1.6\"><span style=\" font-style: italic; font-weight: bold\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi finibus euismod ipsum. Etiam viverra non mauris non ultrices. Maecenas faucibus dolor a elementum mattis. Nullam sit amet efficitur diam. Mauris porta enim sed lacus ornare molestie. Sed vitae eros augue. Praesent sed erat est. Quisque consectetur fringilla interdum. Fusce non dui viverra,&nbsp;</span></p>\r\n\n\r\n<p style=\" color: rgb(65, 65, 65); font-size: 14px; line-height: 1.6\"><br /></p>\r\n\n\r\n<ul><li>lacinia libero ac, lobortis eros.&nbsp;</li><li><span style=\" font-weight: bold\">Aliquam ac nisl quis purus varius gravida at vel ante.&nbsp;</span></li><li>Aliquam dapibus blandit leo, id sollicitudin nulla tempor maximus.&nbsp;</li><li>Donec id dolor porta, varius velit at, bibendum augue.&nbsp;</li><li>Nulla malesuada eleifend ipsum tempus convallis.&nbsp;</li><li>Proin est diam, sollicitudin et enim a, ornare malesuada dolor.</li></ul>"
+    },
+    {
+      "name": "Male Jeans Tommy Filfiger",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4590,
+      "discount": 80,
+      "finalPrice": 918,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p11.jpg",
+        "product/p25.jpg",
+        "product/p26.jpg"
+      ],
+      "status": true,
+      "id": "a034",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras condimentum elementum lectus, non facilisis dui. Integer vestibulum ligula quis magna venenatis, non imperdiet dolor viverra. Duis neque mauris, mollis ac dui ac, laoreet molestie purus. Donec consequat tellus ac eleifend sollicitudin. Sed magna neque, elementum vel placerat vitae, rutrum nec ex. Proin vel finibus lectus, a sagittis purus. Praesent a odio at nisl consectetur tempus. Praesent id mauris dolor.</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<ul><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Nunc fermentum consequat risus sed ornare.&nbsp;</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Ut euismod sagittis leo. Sed vulputate urna sit amet volutpat dignissim.</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Donec a lobortis tortor. Duis eleifend porttitor consectetur.&nbsp;</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Aliquam eget nibh non nisl finibus ultricies.&nbsp;</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Nullam dapibus quam nec lacus maximus, consectetur semper nisl dignissim.</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Aenean consectetur at arcu non aliquet.&nbsp;</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae;</li><li style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">&nbsp;Proin vitae ornare augue. In consectetur vel nisl a lobortis.</li></ul>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Tommy Filfiger",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 3460,
+      "discount": 50,
+      "finalPrice": 1730,
+      "stock": false,
+      "stockQuantity": 0,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p11.jpg",
+        "product/p44.jpg"
+      ],
+      "status": true,
+      "id": "b2fb",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "Test Product"
+    },
+    {
+      "name": "Female Jeans Mufti",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 5678,
+      "discount": 80,
+      "finalPrice": 1135,
+      "stock": true,
+      "stockQuantity": 15,
+      "pic": [
+        "product/p12.jpg",
+        "product/p17.jpg",
+        "product/p19.jpg",
+        "product/p33.jpg",
+        "product/p38.jpg",
+        "product/p40.jpg",
+        "product/p47.jpg",
+        "product/p53.jpg",
+        "product/p55.jpg",
+        "product/p73.jpg"
+      ],
+      "status": true,
+      "id": "5994",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "Test Product"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4450,
+      "discount": 50,
+      "finalPrice": 2225,
+      "stock": true,
+      "stockQuantity": 49,
+      "pic": [
+        "product/p1.jpg",
+        "product/p50.jpg",
+        "product/p3.jpg",
+        "product/p4.jpg"
+      ],
+      "status": true,
+      "id": "7ae1",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, <span style=\"font-weight: bold;\">consectetur adipiscing elit</span>. Sed non mauris vehicula, laoreet turpis vitae, bibendum lorem.&nbsp;</span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><br /></p>\r\n\n\n\n\n\n\n\n\n\n\r\n<ul><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Vivamus ante urna, accumsan a sem vitae, ultricies posuere nulla. In odio ex, ornare eleifend sem vitae, molestie condimentum justo.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Aliquam erat volutpat. Fusce dui massa, egestas at mauris a, tristique aliquam ante. Suspendisse et mi quam.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Aliquam nunc purus, pulvinar eget erat in, porta viverra dui.</span></li><li><span style=\"font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255); font-weight: bold; color: rgb(51, 102, 255);\">&nbsp;Praesent porta tellus eget ipsum condimentum consequat ut tempus nulla.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Ut vitae diam sed purus facilisis egestas. Morbi dapibus convallis sapien, mollis interdum velit auctor nec.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Nunc mauris augue, sollicitudin id nulla eget, euismod convallis nisi. Quisque sed ipsum tellus. Aliquam congue facilisis maximus.</span></li></ul>"
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4450,
+      "discount": 50,
+      "finalPrice": 2225,
+      "stock": true,
+      "stockQuantity": 47,
+      "pic": [
+        "product/p1.jpg"
+      ],
+      "status": true,
+      "id": "13fa",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Praesent turpis odio, pulvinar eu turpis ut, vestibulum consequat turpis. Pellentesque et auctor augue. Ut dictum quam eu sem vehicula rutrum. Donec blandit eu quam id lobortis. Duis ac volutpat orci. Nulla sed accumsan ipsum, sit amet tristique eros. Suspendisse potenti. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Fusce et quam in ligula ultricies sodales. Nulla tortor urna, lacinia et elementum vitae, pharetra ac leo. Donec vitae libero convallis, tempor est ac, fringilla lectus. Donec eget interdum urna, sit amet blandit justo. Pellentesque justo urna, ultrices quis tortor quis, condimentum suscipit mauris. Phasellus commodo, ex vel luctus tristique, turpis urna efficitur urna, tincidunt ullamcorper arcu lorem ut lorem. Aenean scelerisque faucibus nunc iaculis luctus.</span>\n<br /></p>"
+    },
+    {
+      "name": "Male Shirt Green Check",
+      "mainCategory": "Male",
+      "subCategory": "Shirt",
+      "brand": "Nike",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 3460,
+      "discount": 70,
+      "finalPrice": 1038,
+      "stock": true,
+      "stockQuantity": 38,
+      "pic": [
+        "product/p25.jpg",
+        "product/p26.jpg"
+      ],
+      "status": true,
+      "id": "9517",
+      "maincategory": "Male",
+      "subcategory": "Trouser",
+      "description": "Phasellus consequat malesuada consequat. Duis lacinia aliquet risus, et feugiat dolor porta vitae. Fusce sodales nunc purus, vel sodales diam convallis at. Nam consectetur eu sapien eget iaculis. Vestibulum nec ligula id massa consectetur posuere in ut lectus. Nullam eleifend venenatis mattis. Cras nec iaculis lacus. Quisque ornare ultricies mauris a pellentesque. Nulla volutpat in ipsum eu laoreet. Vestibulum a felis ligula. Fusce non consectetur ante. Curabitur consectetur, est a aliquet blandit, nunc quam euismod mi, a porttitor metus augue sit amet tellus. Sed iaculis mauris at volutpat interdum. In faucibus tincidunt orci. Nulla tincidunt turpis neque, rutrum faucibus dui sollicitudin quis. Suspendisse vulputate diam sit amet lorem commodo, et iaculis risus mollis."
+    },
+    {
+      "name": "Female Jeans Gucci",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 2343,
+      "discount": 50,
+      "finalPrice": 1171,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p12.jpg",
+        "product/p32.jpg",
+        "product/p47.jpg",
+        "product/p53.jpg",
+        "product/p55.jpg"
+      ],
+      "status": true,
+      "id": "321a",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n</p>\r\n\n\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla rutrum mollis lacus at elementum. Nullam eget augue blandit, hendrerit justo ut, feugiat nisi. Etiam luctus sed nibh vitae fringilla. Morbi nunc nun<span style=\"font-weight: bold;\">c, lacinia id erat vitae, </span>vulputate ullamcorper ligula. Aenean tortor eros, porttitor vitae egestas ac, eleifend nec arcu. Nullam sit amet erat scelerisque, dictum diam vitae, tempus tortor. In blandit libero nec neque ornare, eu congue nisl dictum.</p>\r\n\n\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\"><br /></p>\r\n\n\n\n\n\n\n\n\n\n\r\n<ul style=\"list-style: square;\"><li>Maecenas venenatis tem<span style=\"background-color: rgb(255, 255, 255);\">por est, eu molestie diam efficitur vel. Curabitur sit amet faucibus ex.&nbsp;</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">Suspendisse laoreet sem quis mi semper lacinia. Maecenas eleifend magna at blandit rhoncus.&nbsp;</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">Sed tristique neque at sem blandit, vel vestibulum nibh hendrerit. Sed vestibulum faucibus justo</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">quis varius. Donec ullamcorper metus magna, eu pellentesque justo vehicula eget. Etiam</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">malesuada, elit at consectetur tristique, leo nulla blandit ante, ac rutrum magna magna sit amet nisl.</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">Pellentesque iaculis faucibus ipsum sit amet aliquam. Curabitur leo dolor, consequat sed rhoncus efficitur,&nbsp;</span></li><li><span style=\"background-color: rgb(255, 255, 255);\">varius sed lorem. Phasellus laoreet sollicitudin var</span>ius. Proin sagittis quam sit amet suscipit ullamcorper.&nbsp;</li></ul>\r\n\n\n\n\n\nMorbi eu ex a nunc viverra efficitur nec vel lectus. Vivamus pellentesque, diam a fringilla accumsan, metus magna mattis est, mattis eleifend ipsum velit vel dui. Integer dignissim, urna non faucibus porttitor, eros turpis porta urna, at cursus ex tellus ac tellus. Proin id ex tincidunt, congue enim a, lacinia lacus.\n\n\n\n\n\r\n<p><br /></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4597,
+      "discount": 50,
+      "finalPrice": 2298,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p10.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "1d1d",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris in porttitor urna. Sed ac orci id metus egestas rutrum. Nunc placerat sapien vel leo mollis tempus. Cras ut lacus quis massa aliquet venenatis. Donec eget porta ligula. Quisque dolor enim, commodo sit amet tempor vel, interdum nec orci. Vestibulum nulla ex, rutrum porttitor consectetur sed, tincidunt ac justo. Sed scelerisque eu ante et semper. Suspendisse ac felis consequat, dignissim est at, pharetra dui. Maecenas lectus dolor, feugiat in tristique ac, pretium a diam."
+    },
+    {
+      "name": "Male Tshirt Black Cobb",
+      "mainCategory": "Male",
+      "subCategory": "T-Shirt",
+      "brand": "Cobb",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 4500,
+      "discount": 90,
+      "finalPrice": 450,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p3.jpg",
+        "product/p51.jpg",
+        "product/p52.jpg"
+      ],
+      "status": true,
+      "id": "419b",
+      "maincategory": "Male",
+      "subcategory": "Tshir",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris in porttitor urna. Sed ac orci id metus egestas rutrum. Nunc placerat sapien vel leo mollis tempus. Cras ut lacus quis massa aliquet venenatis.&nbsp;</span></p>\r\n\n\r\n<p><br /></p>\r\n<ul><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Donec eget porta ligula. Quisque dolor enim, commodo sit amet tempor vel,</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">interdum nec orci. Vestibulum nulla ex, rutrum porttitor consectetur sed,</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">tincidunt ac justo. Sed scelerisque eu ante et semper. Suspendisse ac felis consequat,</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">dignissim est at, pharetra dui. Maecenas lectus dolor, feugiat in tristique ac,</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">pretium a diam.</span></li></ul>"
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Nike",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 3566,
+      "discount": 50,
+      "finalPrice": 1783,
+      "stock": false,
+      "stockQuantity": 0,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris in porttitor urna. Sed ac orci id metus egestas rutrum. Nunc placerat sapien vel leo mollis tempus. Cras ut lacus quis massa aliquet venenatis. Donec eget porta ligula. Quisque dolor enim, commodo sit amet tempor vel, interdum nec orci. Vestibulum nulla ex, rutrum porttitor consectetur sed, tincidunt ac justo. Sed scelerisque eu ante et semper. Suspendisse ac felis consequat, dignissim est at, pharetra dui. Maecenas lectus dolor, feugiat in tristique ac, pretium a diam.</span>\n</p>",
+      "id": "fafc"
+    },
+    {
+      "name": "Kids Trouser Tommy Hilfiger",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 45800,
+      "discount": 80,
+      "finalPrice": 9160,
+      "stock": true,
+      "stockQuantity": 40,
+      "pic": [
+        "product/p63.jpg",
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p64.jpg",
+        "product/p66.jpg"
+      ],
+      "status": true,
+      "id": "b686",
+      "maincategory": "Kids",
+      "subcategory": "Trouser",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam rhoncus purus mi, a rutrum sem egestas et. Duis a tristique odio. Duis facilisis eros in ultricies volutpat. Proin vel mattis nibh. Morbi vitae vestibulum ante, nec rhoncus dolor. Maecenas consectetur eu tellus et bibendum. Sed placerat lectus at mi posuere, eget tincidunt lorem fringilla. Mauris nec ligula sem. Morbi at purus fermentum, facilisis leo sed, bibendum odio. Etiam tristique orci elit, non commodo quam fermentum vitae. Praesent ex metus, fringilla eget arcu vitae, venenatis facilisis mi. Duis ultricies velit porta, tempor turpis vitae, sagittis sapien. Donec feugiat nulla eu turpis hendrerit, pretium feugiat felis ornare. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>\n<br /></p>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "COBB",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 45800,
+      "discount": 95,
+      "finalPrice": 2290,
+      "stock": true,
+      "stockQuantity": 10,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p11.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "id": "f6cc",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n</p>\r\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque at vulputate orci. Nam gravida urna in dictum dictum. Vivamus tincidunt, erat tristique facilisis scelerisque, nisl tellus laoreet purus, et ultricies libero odio in metus. Donec mattis arcu viverra fringilla tincidunt. Pellentesque ornare felis turpis, sed suscipit metus pulvinar vel. Sed facilisis porttitor libero sollicitudin rhoncus. Aenean sed congue sem. Aenean et sem sed massa mollis vulputate. Curabitur aliquet turpis at aliquam aliquam. Suspendisse luctus, justo a dapibus blandit, urna ligula cursus lorem, a lacinia massa neque a leo. Curabitur eget venenatis urna, eget rhoncus neque. Morbi vulputate vitae odio at faucibus. Nulla porta sem in dui finibus, id efficitur enim eleifend. Vivamus faucibus iaculis accumsan.</p>\r\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Maecenas elementum pulvinar mauris at dictum. Morbi a lacinia ipsum, ut commodo augue. Phasellus nec tortor eu eros ullamcorper dignissim. Nam nec orci eu eros viverra tempor quis interdum nunc. Vivamus ultrices, risus at congue venenatis, enim risus pharetra metus, id molestie massa ligula et neque. Etiam et augue interdum, lacinia mauris vestibulum, tempor dui. Quisque auctor eu elit ut viverra. Proin scelerisque dolor metus, ut dapibus orci consequat venenatis.</p>\r\n\n\n\n\n\n\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Cras sit amet arcu venenatis, scelerisque neque eu, tempus turpis. Vivamus porta eros eu nisl suscipit, eleifend vehicula nunc fermentum. Suspendisse molestie, eros quis ullamcorper congue, mauris magna condimentum turpis, a hendrerit orci felis eu nisl. Nulla mi erat, accumsan in est non, rhoncus tincidunt lectus. Quisque augue leo, molestie et lacus et, rutrum efficitur nunc. Fusce et lacus euismod, rhoncus risus et, dignissim orci. Nunc ullamcorper sem dui, egestas lacinia augue eleifend sit amet. Vestibulum ac metus turpis. Nulla a volutpat diam. Nam accumsan id eros et commodo. Nulla facilisi.</p>\r\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Nike",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4000,
+      "discount": 75,
+      "finalPrice": 1000,
+      "stock": false,
+      "stockQuantity": 0,
+      "pic": [
+        "product/p2.jpg",
+        "product/p11.jpg",
+        "product/p16.jpg",
+        "product/p44.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "id": "6342",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>&nbsp;<span style=\"background-color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;, Arial, sans-serif; text-align: justify;\"><span style=\"font-weight: bold;\">Lorem ipsum dolor sit amet</span>, consectetur adipiscing elit. Nunc posuere neque et lorem ullamcorper ullamcorper. Vestibulum vehicula ex lectus. Maecenas a consectetur ligula. Pellentesque non quam sem. Aenean euismod augue efficitur justo blandit, non tempus felis imperdiet. Sed nulla tellus, ornare eget ligula vel, dictum eleifend mi. Suspendisse pharetra porta erat.te placerat mauris, auctor cursus leo lorem sit amet leo. Aliquam erat volutpat. Phasellus vel tristique risus, vel lacinia massa.</span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><span style=\"background-color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;, Arial, sans-serif; text-align: justify;\"><br /></span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><span style=\"background-color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;, Arial, sans-serif; text-align: justify;\"></span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<ul><li><span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Nam suscipit, elit id hendrerit vehicula, ipsum ante placerat mauris, auctor cursus leo lorem sit amet leo. Aliquam erat volutpat. Phasellus vel tristique risus, vel lacinia</span></li><li><span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">\n\n<span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\"><span>&nbsp;</span>In mi urna, convallis vel leo aliquet, pretium tempus quam. Nunc rhoncus pulvinar lacus, consectetur elementum mi porttitor sed. Nam suscipit, elit id hendrerit vehicula, ipsum an</span></span></li><li><span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\"><span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">\n\n<span style=\"color: rgb(65, 65, 65); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">ta erat.te placerat mauris, auctor cursus leo lorem sit<span>&nbsp;</span></span>\n<br /></span></span></li></ul>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Zara",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9850,
+      "discount": 65,
+      "finalPrice": 3447,
+      "stock": false,
+      "stockQuantity": 0,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p10.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "16b4",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "Test Product"
+    },
+    {
+      "name": "Male Tshirt Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "T-Shirt",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 8500,
+      "discount": 85,
+      "finalPrice": 1275,
+      "stock": false,
+      "stockQuantity": 15,
+      "pic": [
+        "product/p3.jpg",
+        "product/p51.jpg",
+        "product/p52.jpg",
+        "product/p10.jpg",
+        "product/p54.jpg"
+      ],
+      "status": true,
+      "id": "6f20",
+      "maincategory": "Male",
+      "subcategory": "Tshirt",
+      "description": "<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Vestibulum non porta nisl. Morbi ut purus tempor sapien bibendum dictum at et orci. Donec commodo nisi ut ante sollicitudin, a placerat dolor ullamcorper. Etiam viverra ligula convallis nulla efficitur, vitae aliquam sem finibus. In quis posuere mauris. Etiam pretium porta semper. In sagittis tincidunt metus nec malesuada. Aenean sit amet lectus vitae nibh vestibulum elementum at nec neque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam eu gravida urna. Suspendisse nec auctor augue. Integer commodo ante non enim ultrices viverra. In pharetra vehicula posuere. Sed lacinia auctor est ut condimentum. Donec vestibulum accumsan orci nec iaculis.</p>\r\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Fusce eget ullamcorper diam, vel molestie velit. Nunc dui augue, vestibulum at mauris ac, tempor iaculis dui. Ut imperdiet non elit sed auctor. Curabitur ullamcorper, magna eget placerat pretium, turpis leo ultrices odio, vitae condimentum ex libero id neque. Sed hendrerit sit amet elit id finibus. Donec sed dolor eget orci consectetur ornare. Vivamus interdum venenatis porta. Donec blandit tincidunt ligula, sit amet malesuada leo pellentesque nec.</p>\r\n\n\r\n<p style=\"margin: 0px 0px 15px; text-align: justify; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255)\">Aliquam vitae arcu bibendum, mattis turpis eget, posuere mauris. Praesent vel elit sed arcu interdum lacinia. Aliquam erat volutpat. Phasellus at faucibus nibh. Aenean in porta lectus. Maecenas mattis auctor egestas. Suspendisse ac nisl finibus, condimentum turpis eget, venenatis massa. Vestibulum sed cursus quam. Sed sed eleifend elit, in cursus enim.</p>"
+    },
+    {
+      "name": "Kids Jeans Adidas",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 7560,
+      "discount": 75,
+      "finalPrice": 1890,
+      "stock": true,
+      "stockQuantity": 39,
+      "pic": [
+        "product/p4.jpg",
+        "product/p42.jpg",
+        "product/p43.jpg",
+        "product/p58.jpg",
+        "product/p60.jpg",
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p64.jpg"
+      ],
+      "status": true,
+      "id": "b6cc",
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "description": "Test"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 6500,
+      "discount": 85,
+      "finalPrice": 975,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p7.jpg"
+      ],
+      "status": true,
+      "id": "2c86",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p><strong><em><ins>Test</ins></em></strong></p>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9850,
+      "discount": 65,
+      "finalPrice": 3447,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p16.jpg",
+        "product/p25.jpg",
+        "product/p26.jpg",
+        "product/p38.jpg",
+        "product/p40.jpg"
+      ],
+      "status": true,
+      "id": "1",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p><span style=\"color: rgb(230,126,35);\"><strong><em><ins>This is Sample Product</ins></em></strong></span></p>"
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "U.S Polo Assn",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 50,
+      "finalPrice": 2250,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p7.jpg",
+        "product/p16.jpg"
+      ],
+      "status": true,
+      "id": "2",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>This is a Sample Product</p>"
+    },
+    {
+      "name": "Male Jeans Black",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "U.S Polo Assn",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 6500,
+      "discount": 65,
+      "finalPrice": 2275,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p5.jpg",
+        "product/p7.jpg",
+        "product/p13.jpg",
+        "product/p15.jpg",
+        "product/p16.jpg"
+      ],
+      "status": true,
+      "id": "3",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Jeans Blue",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "COBB",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 48700,
+      "discount": 87,
+      "finalPrice": 6331,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p25.jpg",
+        "product/p26.jpg",
+        "product/p38.jpg",
+        "product/p40.jpg",
+        "product/p41.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "id": "4",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Tshirt Polo",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "U.S Polo Assn",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 4500,
+      "discount": 80,
+      "finalPrice": 900,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p15.jpg",
+        "product/p24.jpg",
+        "product/p44.jpg"
+      ],
+      "status": true,
+      "id": "5",
+      "maincategory": "Male",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Shirt Nike",
+      "mainCategory": "Male",
+      "subCategory": "Shirt",
+      "brand": "Nike",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 4500,
+      "discount": 90,
+      "finalPrice": 450,
+      "stock": true,
+      "stockQuantity": 44,
+      "pic": [
+        "product/p25.jpg",
+        "product/p26.jpg",
+        "product/p38.jpg",
+        "product/p40.jpg",
+        "product/p41.jpg"
+      ],
+      "status": true,
+      "id": "6",
+      "maincategory": "Male",
+      "subcategory": "Shirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Tshirt Black Adidas",
+      "mainCategory": "Male",
+      "subCategory": "T-Shirt",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 15000,
+      "discount": 80,
+      "finalPrice": 3000,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p3.jpg",
+        "product/p51.jpg",
+        "product/p52.jpg",
+        "product/p54.jpg"
+      ],
+      "status": true,
+      "id": "7",
+      "maincategory": "Male",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Trouser Polo",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "U.S Polo Assn",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 8500,
+      "discount": 85,
+      "finalPrice": 1275,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p49.jpg",
+        "product/p50.jpg"
+      ],
+      "status": true,
+      "id": "8",
+      "maincategory": "Male",
+      "subcategory": "Trouser",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Jeans Slim Fit",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 49,
+      "pic": [
+        "product/p32.jpg",
+        "product/p47.jpg",
+        "product/p53.jpg"
+      ],
+      "status": true,
+      "id": "9",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Jeans Mufti",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 8580,
+      "discount": 80,
+      "finalPrice": 1716,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p9.jpg",
+        "product/p12.jpg",
+        "product/p19.jpg",
+        "product/p32.jpg",
+        "product/p53.jpg",
+        "product/p55.jpg"
+      ],
+      "status": true,
+      "id": "10",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Tshirt Adidas",
+      "mainCategory": "Female",
+      "subCategory": "T-Shirt",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p8.jpg",
+        "product/p9.jpg",
+        "product/p19.jpg",
+        "product/p22.jpg",
+        "product/p23.jpg",
+        "product/p28.jpg",
+        "product/p39.jpg"
+      ],
+      "status": true,
+      "id": "11",
+      "maincategory": "Female",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Tshirt White Mufti",
+      "mainCategory": "Female",
+      "subCategory": "T-Shirt",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 2500,
+      "discount": 85,
+      "finalPrice": 375,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p6.jpg",
+        "product/p8.jpg",
+        "product/p9.jpg",
+        "product/p22.jpg",
+        "product/p23.jpg",
+        "product/p28.jpg"
+      ],
+      "status": true,
+      "id": "12",
+      "maincategory": "Female",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Shirt Gucci",
+      "mainCategory": "Female",
+      "subCategory": "Shirt",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 8585,
+      "discount": 25,
+      "finalPrice": 6438,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p70.jpg",
+        "product/p71.jpg",
+        "product/p72.jpg"
+      ],
+      "status": true,
+      "id": "13",
+      "maincategory": "Female",
+      "subcategory": "Shirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Kids Jeans Tommy Hilfiger",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Tommy Hilfiger",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 5000,
+      "discount": 50,
+      "finalPrice": 2500,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p58.jpg",
+        "product/p59.jpg",
+        "product/p60.jpg",
+        "product/p61.jpg"
+      ],
+      "status": true,
+      "id": "14",
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Tshirt Cobb",
+      "mainCategory": "Male",
+      "subCategory": "T-Shirt",
+      "brand": "COBB",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p3.jpg",
+        "product/p15.jpg",
+        "product/p16.jpg",
+        "product/p24.jpg",
+        "product/p51.jpg",
+        "product/p52.jpg",
+        "product/p54.jpg"
+      ],
+      "status": true,
+      "id": "15",
+      "maincategory": "Male",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Tshirt Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "T-Shirt",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 8585,
+      "discount": 85,
+      "finalPrice": 1287,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p3.jpg",
+        "product/p10.jpg",
+        "product/p24.jpg",
+        "product/p54.jpg"
+      ],
+      "status": true,
+      "id": "16",
+      "maincategory": "Male",
+      "subcategory": "Tshirt",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Jeans Ripped",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9850,
+      "discount": 50,
+      "finalPrice": 4925,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p11.jpg",
+        "product/p13.jpg"
+      ],
+      "status": true,
+      "id": "17",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Male Jeans Slim  Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Mufti",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 7800,
+      "discount": 78,
+      "finalPrice": 1716,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p11.jpg",
+        "product/p16.jpg",
+        "product/p41.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "id": "18",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<h3>Product details</h3>\r\n\n\r\n<p style=\"text-align:left;\"><strong>Material type  </strong> Cotton</p>\r\n\n\r\n<p><strong>Style   </strong> Classic</p>\r\n\n\r\n<p><strong>Closure type </strong> Button</p>\r\n\n\r\n<p><strong>Occasion type</strong> Casual</p>\r\n\n\r\n<p><strong>Care instructions</strong> Machine Wash</p>\r\n\n\r\n<p style=\"text-align:left;\"><strong>Fit type  </strong> Regular</p>\r\n\n\r\n<h3>About this item</h3>\r\n\n\r\n<ul>\n<li>Fabric Care Description :: 100% Cotton, Machine wash</li>\n<li>Fit Type :: Regular Fit</li>\n<li>Rise Type :: Mid Rise</li>\n<li>Closure Type :: Button &amp; Zip</li>\n<li>Stretchability :: Non stretchable</li>\n</ul>\r\n\n\r\n<h3>Additional Information</h3>\r\n\n\r\n<p><br /></p>\r\n\n\r\n<p><br /></p>\r\n\n\r\n<p>Manufacturer</p>\r\n\n\r\n<p>Raymond Uco Denim Pvt Ltd D1 &amp; D2, Apparel Park,,Bangalore,561203,IN, Raymond Uco Denim Pvt Ltd</p>"
+    },
+    {
+      "name": "Male Jeans Adidas",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p7.jpg",
+        "product/p44.jpg",
+        "product/p49.jpg"
+      ],
+      "status": true,
+      "id": "19",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>These <strong>Adidas </strong>jeans are a must-have for any man looking for a classic, versatile pair. Made from a soft, stretchy cotton fabric, they are designed to be comfortable and breathable.</p>\r\n\n\r\n<p>The mid-Blue wash gives them a one-of-a-kind look that will keep them fashion-forward. Add on a denim jacket and sneakers for a classic combination.</p>"
+    },
+    {
+      "name": "Kids Jeans Cobb",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p42.jpg",
+        "product/p43.jpg",
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p64.jpg",
+        "product/p65.jpg",
+        "product/p66.jpg",
+        "product/p67.jpg"
+      ],
+      "status": true,
+      "id": "a483",
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "description": "<p>&nbsp;Lorem ipsum dolor sit a<strong>met consectetur adipisicing elit.</strong> Quo ad assumenda deleniti dolorum pariatur! Ex fugit dolor possimus ut facere. At porro eveniet delectus animi, maxime aliquam ad fugit ab possimus voluptatum minus totam doloremque quo nulla reiciendis, ducimus, temporibus et ut aliquid. <em>Dolore accusantium harum s</em>uscipit minus dignissimos eaque corrupti placeat error enim, sed et non veniam, atque provident voluptas. Quo odio quod voluptate commodi dolores corrupti<code> nihil maxime delectus eveniet? Nihil, quasi vel. Culpa, doloremque, blanditiis porro ad corporis illo vel non ducimus, nulla commodi aperiam enim maio</code>res nobis quo a unde alias tempore nam earum tenetur reprehenderit.</p>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "COBB",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9850,
+      "discount": 95,
+      "finalPrice": 492,
+      "stock": true,
+      "stockQuantity": 42,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p10.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "f496",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": ""
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "U.S Polo Assn",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 9850,
+      "discount": 95,
+      "finalPrice": 492,
+      "stock": true,
+      "stockQuantity": 20,
+      "pic": [
+        "product/p10.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "cd2b",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>Test Product</p>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "COBB",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p11.jpg"
+      ],
+      "status": true,
+      "id": "d500",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "undefined"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 45,
+      "finalPrice": 2475,
+      "stock": true,
+      "stockQuantity": 49,
+      "pic": [
+        "product/p2.jpg",
+        "product/p5.jpg",
+        "product/p11.jpg",
+        "product/p44.jpg"
+      ],
+      "status": true,
+      "id": "8293",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>Test <span style=\"font-weight: bold; text-decoration-line: underline; font-style: italic; background-color: rgb(153, 51, 0); color: rgb(255, 255, 255);\">Product</span></p>"
+    },
+    {
+      "name": "Kids Tshirt Slim Fit",
+      "mainCategory": "Kids",
+      "subCategory": "T-Shirt",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "basePrice": 1500,
+      "discount": 70,
+      "finalPrice": 450,
+      "stock": true,
+      "stockQuantity": 9,
+      "pic": [
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p66.jpg",
+        "product/p67.jpg"
+      ],
+      "status": true,
+      "id": "ba89",
+      "maincategory": "Kids",
+      "subcategory": "Tshirt",
+      "description": "<p>Test <span style=\"font-weight: bold; text-decoration-line: underline; font-style: italic; background-color: rgb(153, 51, 0); color: rgb(255, 255, 255);\">Product</span></p>"
+    },
+    {
+      "name": "Male Jeans Regular Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 4500,
+      "discount": 75,
+      "finalPrice": 1125,
+      "stock": true,
+      "stockQuantity": 19,
+      "pic": [
+        "product/p1.jpg"
+      ],
+      "status": true,
+      "id": "b9f3",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p>Hello World</p>\r\n\n\r\n<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Female Jeans Regular Fit",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Zara",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 7500,
+      "discount": 95,
+      "finalPrice": 375,
+      "stock": true,
+      "stockQuantity": 3,
+      "pic": [
+        "product/p12.jpg",
+        "product/p47.jpg",
+        "product/p53.jpg",
+        "product/p55.jpg"
+      ],
+      "status": true,
+      "id": "a6b7",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "<p>Hello World</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p>This is Sample Product</p>"
+    },
+    {
+      "name": "Kids Jeans Regular Fit",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 3500,
+      "discount": 50,
+      "finalPrice": 1750,
+      "stock": true,
+      "stockQuantity": 18,
+      "pic": [
+        "product/p62.jpg",
+        "product/p63.jpg",
+        "product/p64.jpg",
+        "product/p66.jpg"
+      ],
+      "status": true,
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "id": "f90a",
+      "description": "<p>Hello World</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p>This is Sample Product</p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><a href=\"https://www.ducatindia.com\" target=\"_blank\">Ducat</a><br /></p>"
+    },
+    {
+      "name": "Male Jeans Slim Fit",
+      "mainCategory": "Male",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 5000,
+      "discount": 50,
+      "finalPrice": 2500,
+      "stock": true,
+      "stockQuantity": 50,
+      "pic": [
+        "product/p1.jpg",
+        "product/p2.jpg",
+        "product/p25.jpg",
+        "product/p26.jpg",
+        "product/p16.jpg"
+      ],
+      "status": true,
+      "id": "b86b",
+      "maincategory": "Male",
+      "subcategory": "Jeans",
+      "description": "<p><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec magna justo, pulvinar a tincidunt non, interdum in elit. Donec ornare est nec vestibulum mattis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean dolor tortor, laoreet et efficitur facilisis, iaculis quis lorem. Phasellus congue elit non purus semper cursus. Proin justo orci, luctus nec porta non, pulvinar elementum ipsum. Mauris id metus lectus. Nunc ac bibendum urna, quis pharetra quam.</span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\"><br /></span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<p><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\"></span></p>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<ul><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Aenean facilisis massa aliquet leo mollis, eu ultricies erat tincidunt.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Quisque nec est aliquet, rutrum urna eu, gravida dui.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Vivamus egestas dolor eu tortor bibendum, quis sodales metus dictum.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Morbi tristique eu sapien vel feugiat. Quisque et iaculis nisl. Praesent ante lorem, pellentesque vel sodales sed, ullamcorper sit amet odio.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Integer vestibulum metus scelerisque massa mollis, id iaculis erat porta.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Donec placerat vel orci in aliquam. Aenean convallis tincidunt consequat.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Cras et nunc vitae enim egestas sodales vitae a magna. Etiam quis felis in est feugiat hendrerit.</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Nunc placerat viverra arcu, vel interdum dolor pharetra vel. Quisque vehicula at felis molestie ornare.&nbsp;</span></li><li><span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Nulla tincidunt imperdiet nisl vitae maximus. Vivamus ut tortor nisl. Aliquam ac lacus sed enim tempor posuere.</span></li></ul>\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n<br />"
+    },
+    {
+      "name": "Female Jeans Gucci",
+      "mainCategory": "Female",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Gucci",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 7899,
+      "discount": 90,
+      "finalPrice": 789,
+      "stock": true,
+      "stockQuantity": 19,
+      "pic": [
+        "product/p12.jpg",
+        "product/p17.jpg",
+        "product/p19.jpg",
+        "product/p38.jpg",
+        "product/p40.jpg"
+      ],
+      "status": true,
+      "id": "a44f",
+      "maincategory": "Female",
+      "subcategory": "Jeans",
+      "description": "This is Test Product"
+    },
+    {
+      "name": "Kids Jeans Mufti",
+      "mainCategory": "Kids",
+      "subCategory": "Jeans & Trouser",
+      "brand": "Puma",
+      "color": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "26",
+        "24",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "basePrice": 2500,
+      "discount": 90,
+      "finalPrice": 250,
+      "stock": true,
+      "stockQuantity": 47,
+      "pic": [
+        "product/p57.jpg"
+      ],
+      "status": true,
+      "id": "7820",
+      "maincategory": "Kids",
+      "subcategory": "Jeans",
+      "description": "<p>\n\n<span style=\" font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 14px; text-align: justify; background-color: rgb(255, 255, 255)\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pellentesque odio sem, sed convallis augue facilisis ac. Etiam dictum odio non diam maximus, id consequat lectus egestas. Nunc metus ligula, pellentesque ut dui tempor, egestas feugiat est. Suspendisse eu turpis aliquet, placerat metus non, vulputate est. Maecenas et venenatis urna. Pellentesque cursus hendrerit vehicula. Praesent sapien tellus, rhoncus quis blandit sed, fermentum tempor eros. Vestibulum id nulla nisi. Quisque tempus nulla vitae enim condimentum, ac efficitur augue euismod. Sed pretium blandit lacus nec tincidunt. Sed quam quam, elementum id mollis at, scelerisque sed lorem. Quisque et eros lectus. Phasellus tellus metus, auctor sit amet eros sed, tristique fermentum ex. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus</span>\n<br /></p>"
+    }
+  ],
+  "feature": [
+    {
+      "name": "Secure Payment Options",
+      "pic": "",
+      "status": true,
+      "id": "1818",
+      "icon": "<i class=\"bi bi-shield-lock\"></i>",
+      "shortDescription": "We provide multiple secure payment methods including UPI, debit cards, credit cards, and cash on delivery. Advanced security measures protect customer data and transactions, ensuring a safe and trustworthy payment experience every time customers shop on Apni Dukan."
+    },
+    {
+      "name": "24/7 Customer Support",
+      "icon": "<i class=\"bi bi-headset\"></i>",
+      "shortDescription": "Our dedicated customer support team is available 24/7 to assist with orders, payments, and queries. Whether customers need help tracking an order or resolving an issue, Apni Dukan ensures quick and friendly support for a better shopping experience.",
+      "status": true,
+      "id": "974b"
+    },
+    {
+      "id": "edc8",
+      "name": "Wide Range of Products",
+      "icon": "<i class=\"bi bi-bag\"></i>",
+      "shortDescription": "Our platform offers a wide variety of products including groceries, daily essentials, fashion, and household items. Customers can find everything they need at one place, making Apni Dukan a complete online shopping destination for everyday needs.",
+      "status": true
+    },
+    {
+      "id": "1458",
+      "name": "Fast & Reliable Delivery",
+      "icon": "<i class=\"bi bi-truck\"></i>",
+      "shortDescription": "Apni Dukan ensures quick and reliable delivery of products right to the customer’s doorstep. With trusted delivery partners and real-time order tracking, customers stay informed about their shipments and receive their orders on time without any hassle.",
+      "status": true
+    },
+    {
+      "id": "ea06",
+      "name": "Local Seller Support",
+      "icon": "<i class=\"bi bi-shop\"></i>",
+      "shortDescription": "Apni Dukan empowers local shopkeepers by giving them an online platform to sell their products. This helps small businesses reach more customers, grow digitally, and compete in the online market while supporting the local economy.",
+      "status": true
+    },
+    {
+      "name": "Multiple Payment Options",
+      "icon": "<i class=\"bi bi-credit-card\"></i>",
+      "shortDescription": "Supports UPI, Cash on Delivery, Debit/Credit Cards, and Net Banking.",
+      "status": true,
+      "id": "7c25"
+    },
+    {
+      "id": "35eb",
+      "name": "Live Order Tracking",
+      "icon": "<i class=\"bi bi-chat-dots\"></i>",
+      "shortDescription": "Track your order status in real time from confirmation to dispatch and delivery.",
+      "status": true
+    },
+    {
+      "id": "831a",
+      "name": "Voice-Based Ordering",
+      "icon": "<i class=\"bi bi-mic\"></i>",
+      "shortDescription": "Place orders using voice commands in Hindi or Hinglish for a faster, user-friendly shopping experience.",
+      "status": true
+    }
+  ],
+  "faq": [
+    {
+      "id": "4901",
+      "question": "What is Apni Dukan?",
+      "answer": "Apni Dukan is an online shopping platform where you can buy quality products at affordable prices, delivered directly to your doorstep.",
+      "status": true
+    },
+    {
+      "id": "7cb2",
+      "question": "How do I place an order on Apni Dukan?",
+      "answer": "Simply browse the products, add your desired items to the cart, proceed to checkout, and complete the payment to place your order.",
+      "status": true
+    },
+    {
+      "id": "ab10",
+      "question": "What are the delivery charges?",
+      "answer": "Delivery charges may vary based on your location and order value. Free delivery may be available on selected products or minimum order amounts.",
+      "status": true
+    },
+    {
+      "question": "Can I track my order? ",
+      "answer": "Yes, once your order is shipped, you will receive a tracking link via SMS or email. You can also track it from the “My Orders” section.",
+      "status": true,
+      "id": "3a08"
+    },
+    {
+      "id": "a892",
+      "question": "What is your return and refund policy?",
+      "answer": "Most products can be returned within 7 days of delivery if they are unused and in original condition. Refunds are processed after quality checks.",
+      "status": true
+    },
+    {
+      "id": "c952",
+      "question": "What should I do if I receive a damaged or wrong product?",
+      "answer": "Please contact Apni Dukan customer support within 48 hours of delivery with order details and images. We’ll resolve it quickly.",
+      "status": true
+    },
+    {
+      "id": "d726",
+      "question": "How can I contact Apni Dukan customer support?",
+      "answer": "You can reach us via email, phone, or the contact form on our website. Our support team is available to assist you with any queries.",
+      "status": true
+    },
+    {
+      "id": "5ed1",
+      "question": "How long does delivery take?",
+      "answer": "Orders are usually delivered within 3–7 business days, depending on your location and product availability.",
+      "status": true
+    },
+    {
+      "id": "d8b1",
+      "question": "What payment methods are accepted?",
+      "answer": "Apni Dukan accepts UPI, credit/debit cards, net banking, wallets, and Cash on Delivery (COD) on eligible orders.",
+      "status": true
+    },
+    {
+      "id": "bce2",
+      "question": "Do I need to create an account to shop?",
+      "answer": "Yes, creating an account helps you track orders, manage addresses, and receive exclusive offers. The sign-up process is quick and free.",
+      "status": true
+    }
+  ],
+  "setting": [
+    {
+      "map1": "https://www.google.com/maps/place/Sadar+Bazaar,+New+Delhi,+Delhi/@28.6549893,77.2007231,15z/data=!3m1!4b1!4m6!3m5!1s0x390cfd6a4419fdef:0xbcaad078970adaad!8m2!3d28.6585105!4d77.2127305!16zL20vMDVzNHN6?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "map2": "https://maps.google.com/maps?q=Shadar+Bazar%2C+Delhi&t=k&z=13&ie=UTF8&iwloc=&output=embed",
+      "siteName": "APNI DUKAN",
+      "logoTop": "logo/logo.png",
+      "logoBottom": "logo/logo-dark.png",
+      "address": "Shadar Bazar, Delhi - 110053",
+      "email": "deepanshugupta508@gmail.com",
+      "phone": "9354769933",
+      "whatsapp": "9354769933",
+      "facebook": "",
+      "instagram": "",
+      "twitter": "",
+      "linkedin": "",
+      "youtube": "",
+      "privacyPolicy": "<p><br /></p>\r\n<ol style=\"list-style: decimal;\"><li data-start=\"103\" data-end=\"285\"><p data-start=\"106\" data-end=\"285\"><strong data-start=\"106\" data-end=\"141\">Personal Information Collection</strong><br data-start=\"141\" data-end=\"144\" />\nWe collect basic customer information such as name, phone number, email address, delivery address, and order details to process purchases.</p>\n</li><li></li><li data-start=\"287\" data-end=\"436\">\n<p data-start=\"290\" data-end=\"436\"><strong data-start=\"290\" data-end=\"312\">Use of Information</strong><br data-start=\"312\" data-end=\"315\" />\nCollected information is used only to process orders, deliver products, manage payments, and provide customer support.</p>\n</li><li></li><li data-start=\"438\" data-end=\"584\">\n<p data-start=\"441\" data-end=\"584\"><strong data-start=\"441\" data-end=\"461\">Payment Security</strong><br data-start=\"461\" data-end=\"464\" />\nAll payments are processed through secure third-party payment gateways. We do not store your card or banking details.</p>\n</li><li></li><li data-start=\"586\" data-end=\"747\">\n<p data-start=\"589\" data-end=\"747\"><strong data-start=\"589\" data-end=\"612\">Information Sharing</strong><br data-start=\"612\" data-end=\"615\" />\nCustomer data is shared only with trusted partners like delivery services and payment providers, and never sold to third parties.</p>\n</li><li></li><li data-start=\"749\" data-end=\"866\">\n<p data-start=\"752\" data-end=\"866\"><strong data-start=\"752\" data-end=\"769\">Cookies Usage</strong><br data-start=\"769\" data-end=\"772\" />\nOur website may use cookies to improve user experience, website performance, and analytics.</p>\n</li><li></li><li data-start=\"868\" data-end=\"1000\">\n<p data-start=\"871\" data-end=\"1000\"><strong data-start=\"871\" data-end=\"890\">Data Protection</strong><br data-start=\"890\" data-end=\"893\" />\nWe take reasonable security measures to protect customer information from unauthorized access or misuse.</p>\n</li><li></li><li data-start=\"1002\" data-end=\"1140\">\n<p data-start=\"1005\" data-end=\"1140\"><strong data-start=\"1005\" data-end=\"1023\">Policy Updates</strong><br data-start=\"1023\" data-end=\"1026\" />\nApni Dukan reserves the right to update this Privacy Policy at any time. Changes will be posted on the website.</p></li></ol>\r\n<br />",
+      "termCondition": "<p>\n\n</p>\r\n<ol data-start=\"88\" data-end=\"967\"><li data-start=\"88\" data-end=\"224\"><p data-start=\"91\" data-end=\"224\"><strong data-start=\"91\" data-end=\"114\">Acceptance of Terms</strong><br data-start=\"114\" data-end=\"117\" />\nBy accessing or using Apni Dukan, you agree to follow all terms and conditions mentioned on the website.</p>\n</li>\n<li data-start=\"226\" data-end=\"322\">\n<p data-start=\"229\" data-end=\"322\"><strong data-start=\"229\" data-end=\"249\">User Eligibility</strong><br data-start=\"249\" data-end=\"252\" />\nUsers must be at least 18 years old to place orders on the website.</p>\n</li>\n<li data-start=\"324\" data-end=\"446\">\n<p data-start=\"327\" data-end=\"446\"><strong data-start=\"327\" data-end=\"350\">Product Information</strong><br data-start=\"350\" data-end=\"353\" />\nProduct images and descriptions are for reference only. Actual products may vary slightly.</p>\n</li>\n<li data-start=\"448\" data-end=\"571\">\n<p data-start=\"451\" data-end=\"571\"><strong data-start=\"451\" data-end=\"472\">Pricing &amp; Payment</strong><br data-start=\"472\" data-end=\"475\" />\nAll prices are listed in INR. Payments must be made through available secure payment methods.</p>\n</li>\n<li data-start=\"573\" data-end=\"710\">\n<p data-start=\"576\" data-end=\"710\"><strong data-start=\"576\" data-end=\"598\">Order Cancellation</strong><br data-start=\"598\" data-end=\"601\" />\nApni Dukan reserves the right to cancel any order due to stock issues, pricing errors, or suspected fraud.</p>\n</li>\n<li data-start=\"712\" data-end=\"830\">\n<p data-start=\"715\" data-end=\"830\"><strong data-start=\"715\" data-end=\"736\">Returns &amp; Refunds</strong><br data-start=\"736\" data-end=\"739\" />\nReturns and refunds are subject to the company’s Refund Policy available on the website.</p>\n</li>\n<li data-start=\"832\" data-end=\"967\">\n<p data-start=\"835\" data-end=\"967\"><strong data-start=\"835\" data-end=\"862\">Limitation of Liability</strong><br data-start=\"862\" data-end=\"865\" />\nApni Dukan is not responsible for indirect damages arising from the use of the website or products.</p>\n</li>\n</ol>\r\n\n\n\r\n<br />",
+      "id": "6a64"
+    }
+  ],
+  "user": [
+    {
+      "id": "0b68",
+      "name": "Deepankar",
+      "username": "deep",
+      "email": "deepanshugupta508@gmail.com",
+      "phone": "9354769933",
+      "password": "fgh",
+      "role": "Buyer",
+      "status": true,
+      "address": [
+        {
+          "name": "Priyanshu",
+          "email": "Priyansh098@gmail.com",
+          "phone": "9354769934",
+          "address": "Iamr Group Of institute Near Duhai Metro Station",
+          "pin": "456789",
+          "city": "Gaziyabad",
+          "state": "Up"
+        }
+      ]
+    },
+    {
+      "id": "c77b",
+      "name": "Deepankar",
+      "username": "dev",
+      "email": "deepanshugupta58@gmail.com",
+      "phone": "9354769933",
+      "password": "Deep508@",
+      "role": "Buyer",
+      "status": true
+    },
+    {
+      "id": "8cd4",
+      "name": "Himanshu",
+      "username": "Hemant",
+      "email": "hemant05@gmail.com",
+      "phone": "9354769934",
+      "password": "Hemant098@",
+      "role": "Buyer",
+      "status": true
+    }
+  ],
+  "cart": [
+    {
+      "id": "9933",
+      "user": "0b68",
+      "product": "11",
+      "qty": 1,
+      "color": "White",
+      "size": "xxxl",
+      "total": 2475,
+      "name": "Female Tshirt Adidas",
+      "brand": "Adidas",
+      "stockQuantity": 50,
+      "price": 2475,
+      "pic": "product/p8.jpg"
+    },
+    {
+      "id": "d323",
+      "user": "0b68",
+      "product": "09c7",
+      "qty": 1,
+      "color": "Blue",
+      "size": "24",
+      "total": 1335,
+      "name": "Male Jeans Slim Fit",
+      "brand": "Mufti",
+      "stockQuantity": 48,
+      "price": 1335,
+      "pic": "product/p25.jpg"
+    }
+  ],
+  "checkout": [],
+  "wishlist": [
+    {
+      "id": "0958",
+      "user": "0b68",
+      "product": "11",
+      "name": "Female Tshirt Adidas",
+      "brand": "Adidas",
+      "color": [
+        "White",
+        "Blue",
+        "Black",
+        "Green",
+        "Red",
+        "Purple",
+        "Pink"
+      ],
+      "size": [
+        "xxxl",
+        "xxl",
+        "xl",
+        "lg",
+        "sm",
+        "md",
+        "xs"
+      ],
+      "stockQuantity": 50,
+      "price": 2475,
+      "pic": "product/p8.jpg"
+    },
+    {
+      "id": "7857",
+      "user": "0b68",
+      "product": "09c7",
+      "name": "Male Jeans Slim Fit",
+      "brand": "Mufti",
+      "color": [
+        "Blue",
+        "Black"
+      ],
+      "size": [
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "stockQuantity": 48,
+      "price": 1335,
+      "pic": "product/p25.jpg"
+    }
+  ],
+  "testimonial": [],
+  "contactus": [],
+  "newsletter": [
+    {
+      "id": "7f6f",
+      "email": "deepanshugupta508@gmail.com",
+      "status": true
+    }
+  ]
+}
